@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-oswald: "Oswald", sans-serif;
+  --font-inter-tight: "Inter Tight", sans-serif;
+  --font-sans: "Inter", "Manrope", sans-serif;
+  
+  --color-brand-orange: #f97316;
+  --color-brand-navy: #020817;
+  --color-brand-navy-light: #0b1528;
+  --color-brand-navy-dark: #01040a;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-navy);
+  }
+}
+
+/* Custom utilities */
+.text-clamp-title {
+  font-size: clamp(3rem, 8vw + 1rem, 7.5rem);
+}
+
+.text-clamp-subtitle {
+  font-size: clamp(1.25rem, 3vw + 0.5rem, 2.75rem);
+}
+
+.text-clamp-section-title {
+  font-size: clamp(2rem, 5vw + 0.5rem, 4.5rem);
+}
+
+/* Glassmorphism effects */
+.glass-panel {
+  background: rgba(11, 21, 40, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-heavy {
+  background: rgba(2, 8, 23, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-navy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(249, 115, 22, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-orange);
+}
